@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Scoops for a Cause - Lions Club Charity Event</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Lions Club</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#flavors">Ice Cream</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Sweet Scoops for a <span class="highlight">Sweet Cause</span></h1>
+            <p class="hero-subtitle">Join Lions Club in making a difference, one delicious scoop at a time!</p>
+            <p class="hero-description">Every ice cream purchase helps fund our community service projects and supports those in need.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('flavors')">
+                    <i class="fas fa-ice-cream"></i> Order Now
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('about')">
+                    <i class="fas fa-heart"></i> Learn More
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="ice-cream-illustration">
+                <i class="fas fa-ice-cream fa-8x"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Our Mission</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>Community Service</h3>
+                    <p>Lions Club has been serving our community for decades, focusing on vision care, hunger relief, and disaster response.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-ice-cream"></i>
+                    <h3>Sweet Fundraising</h3>
+                    <p>Our delicious ice cream sales directly fund local charity projects and help us reach more people in need.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Global Impact</h3>
+                    <p>Part of the world's largest service club organization, making a difference locally and internationally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ice Cream Flavors Section -->
+    <section id="flavors" class="flavors">
+        <div class="container">
+            <h2 class="section-title">Our Delicious Flavors</h2>
+            <p class="section-subtitle">Every scoop supports a great cause!</p>
+            <div class="flavors-grid">
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍓</div>
+                    <h3>Strawberry Delight</h3>
+                    <p>Fresh strawberries in creamy vanilla base</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Strawberry Delight')">Order Now</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍫</div>
+                    <h3>Chocolate Dream</h3>
+                    <p>Rich chocolate with chocolate chips</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Chocolate Dream')">Order Now</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍦</div>
+                    <h3>Vanilla Classic</h3>
+                    <p>Traditional vanilla made with real vanilla beans</p>
+                    <div class="price">$4.50</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Vanilla Classic')">Order Now</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🥭</div>
+                    <h3>Mango Tropical</h3>
+                    <p>Exotic mango flavor with tropical twist</p>
+                    <div class="price">$5.50</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Mango Tropical')">Order Now</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍪</div>
+                    <h3>Cookies & Cream</h3>
+                    <p>Vanilla ice cream with chocolate cookie pieces</p>
+                    <div class="price">$5.50</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Cookies & Cream')">Order Now</button>
+                </div>
+                <div class="flavor-card">
+                    <div class="flavor-icon">🍒</div>
+                    <h3>Cherry Bliss</h3>
+                    <p>Sweet cherries in smooth vanilla cream</p>
+                    <div class="price">$5.00</div>
+                    <button class="btn btn-order" onclick="orderFlavor('Cherry Bliss')">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="container">
+            <h2 class="section-title">Your Impact</h2>
+            <div class="impact-stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1250">0</div>
+                    <div class="stat-label">Meals Provided</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="85">0</div>
+                    <div class="stat-label">Families Helped</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Funds Raised ($)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Volunteers</div>
+                </div>
+            </div>
+            <div class="impact-description">
+                <p>Every ice cream purchase directly contributes to our community service projects. Your support helps us provide vision screenings, food assistance, and disaster relief to those who need it most.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@lionsclub-icecream.org</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Community Street, Your City</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Lions Club</span>
+                </div>
+                <p>&copy; 2024 Lions Club Ice Cream Charity Event. All rights reserved.</p>
+                <p>We Serve - Making a difference one scoop at a time!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Order Ice Cream</h2>
+            <div id="orderDetails">
+                <p>Selected Flavor: <span id="selectedFlavor"></span></p>
+                <div class="quantity-selector">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+                <div class="total-price">
+                    <strong>Total: $<span id="totalPrice">0.00</span></strong>
+                </div>
+                <button class="btn btn-primary" onclick="confirmOrder()">Confirm Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
